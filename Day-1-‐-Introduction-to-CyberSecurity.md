@@ -2,9 +2,9 @@ CYBERSECIRITY:
 It is a process of defending computer services and mobile devices from attackers.
 
 CIA TRIAD:
-*Confidentiality: To ensure sensitive information inaccessable to unauthorized user.
-*Integrity: Guarding the data such that no improper information, modification or theft takes place.
-*Availability: Ensuring the services provided towards the user is acessable at any particular time.
+* Confidentiality: To ensure sensitive information inaccessable to unauthorized user.
+* Integrity: Guarding the data such that no improper information, modification or theft takes place.
+* Availability: Ensuring the services provided towards the user is acessable at any particular time.
 
 CYBERTHREATS:
 Common thretas are Phishing, Malware and Ransomware.
@@ -18,10 +18,10 @@ TYPES OF FIREWALL:
 
 CRITICAL INFRASTRUCTURE:
 Mainly used cybersecurity practices are from;
-*Banking & finance
-*Healthcare
-*Government
-*Energy
+* Banking & finance
+* Healthcare
+* Government
+* Energy
 
 EVERYDAY APPLICATIONS USED:
 These are mainly used on Cloud security, IOT Security, Mobile Security and Identity Management
