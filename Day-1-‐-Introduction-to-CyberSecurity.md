@@ -10,7 +10,7 @@ CYBERTHREATS:
 Common thretas are Phishing, Malware and Ransomware.
 
 TYPES OF FIREWALL:
-1] Packet-filtering --> used to inspect static packets.
+1* Packet-filtering --> used to inspect static packets.
 2} Statefull inspect --> used to track active connection and remembers the traffic involved.
 3] Proxy --> acts as a bridge between users and servers.
 4] Next generation --> used to track advanced threats.
