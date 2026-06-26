@@ -17,6 +17,6 @@ If you want to gain targeted/victim access to the computer or any other system, 
 3. Execute command ren cmd.exe utilman.exe
 4. Select continue
 
-If you wwant to make sure the bypass activity stays hidden;
+If you want to make sure the bypass activity stays hidden;
 1. Run Windows Powershell as administrator
 2. Execute command sfc /scannow.
