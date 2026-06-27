@@ -3,9 +3,9 @@ A hacker is someone who uses technical knowledge to find or exploit weaknesses i
 
 
 # TYPES OF HACKERS
-1. Black hat hacker --> Illegal
-2. White hat hacker --> Legal
-3. Purple hat hacker --> Works on both side
+1. **_Black hat hacker_** --> Illegal
+2. **_White hat hacker_** --> Legal
+3. **_Purple hat hacker_** --> Works on both side
 
 
 # BYPASSING THE PASSWORD TO OUR CHOICE
