@@ -2,9 +2,9 @@
 It is a process of defending computer services and mobile devices from attackers.
 
 # CIA TRIAD:
-1. _Confidentiality_: To ensure sensitive information inaccessable to unauthorized user.
-2. _Integrity_: Guarding the data such that no improper information, modification or theft takes place.
-3. _Availability_: Ensuring the services provided towards the user is acessable at any particular time.
+1. **_Confidentiality_**: To ensure sensitive information inaccessable to unauthorized user.
+2. **_Integrity_**: Guarding the data such that no improper information, modification or theft takes place.
+3. **_Availability_**: Ensuring the services provided towards the user is acessable at any particular time.
 
 # CYBERTHREATS:
 Common thretas are Phishing, Malware and Ransomware.
@@ -27,8 +27,8 @@ Mainly used cybersecurity practices are from;
 These are mainly used on Cloud security, IOT Security, Mobile Security and Identity Management
 
 The main cybersecurity fields are off;
-1. _Red team_ --> To attack(Offenive).
-2. _Bue team_ --> To protect(Defensive).
+1. **_Red team_** --> To attack(Offenive).
+2. **_Bue team_ **--> To protect(Defensive).
 
 # WINDOWS CMD COMMANDS:
 * cd --> Used to change directory.
