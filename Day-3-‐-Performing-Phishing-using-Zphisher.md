@@ -5,7 +5,7 @@
 * nmap -P -Pn --> Works as ping, but performed inside nmap.
 * nmap -sV --> Service version of targeted one.
 
-# Phishing attack
+# PERFORMING PHISHING ATTACK
 1. Find any zphisher tool from the github and install it on your linux.
 ex: git clone --depth=1 https://github.com//[profile]. 
 2. Execute the commands;
