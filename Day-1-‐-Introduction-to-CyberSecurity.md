@@ -2,19 +2,19 @@
 It is a process of defending computer services and mobile devices from attackers.
 
 # CIA TRIAD:
-1. Confidentiality: To ensure sensitive information inaccessable to unauthorized user.
-2. Integrity: Guarding the data such that no improper information, modification or theft takes place.
-3. Availability: Ensuring the services provided towards the user is acessable at any particular time.
+1. _Confidentiality_: To ensure sensitive information inaccessable to unauthorized user.
+2. _Integrity_: Guarding the data such that no improper information, modification or theft takes place.
+3. _Availability_: Ensuring the services provided towards the user is acessable at any particular time.
 
 # CYBERTHREATS:
 Common thretas are Phishing, Malware and Ransomware.
 
 # TYPES OF FIREWALL:
-1. Packet-filtering --> used to inspect static packets.
-2. Statefull inspect --> used to track active connection and remembers the traffic involved.
-3. Proxy --> acts as a bridge between users and servers.
-4. Next generation --> used to track advanced threats.
-5. Web application --> used on front end a[plication.
+1. _Packet-filtering_ --> used to inspect static packets.
+2. _Statefull inspect_ --> used to track active connection and remembers the traffic involved.
+3. _Proxy_ --> acts as a bridge between users and servers.
+4. _Next generation_ --> used to track advanced threats.
+5. _Web application_ --> used on front end a[plication.
 
 # CRITICAL INFRASTRUCTURE:
 Mainly used cybersecurity practices are from;
@@ -27,8 +27,8 @@ Mainly used cybersecurity practices are from;
 These are mainly used on Cloud security, IOT Security, Mobile Security and Identity Management
 
 The main cybersecurity fields are off;
-1. Red team --> To attack(Offenive).
-2. Bue team --> To protect(Defensive).
+1. _Red team_ --> To attack(Offenive).
+2. _Bue team_ --> To protect(Defensive).
 
 # WINDOWS CMD COMMANDS:
 * cd --> Used to change directory.
