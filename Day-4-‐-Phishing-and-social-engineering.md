@@ -10,7 +10,7 @@ Hacker performs many cyber attack for many objective reasons. Here, the common t
 * sudo bash install.sh
 * sudo python3 -m pip install -r requirements.txt
 * sudo python3 st.py
-2. After exzecutingf the commands, an interface appears with 2 adresses;
+2. After executing the commands, an interface appears with 2 adresses;
 * http://localhost:2525 --> This contains private adress.
 * ngrok:2525 --> This contains Public address.
 3. We know that to establish a reverse connection to the user, we must have public address of our system and then send it to the target. Before opening the ngrok link, you must have install the ngrok command on your kali linux. So create an ngrok account via browser, then it shows 3 steps with commands to install the ngrok with key and credentials.
