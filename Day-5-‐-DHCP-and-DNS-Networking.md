@@ -1,5 +1,5 @@
 # TYPES OF NETWORKING
-1. **_TCP_** : It is a 3 way handshake. Mainly works on HTTP,HTTPS and DHCP. It is the most secured networking
+1.  **_TCP_** : It is a 3 way handshake. Mainly works on HTTP,HTTPS and DHCP. It is the most secured networking
 
 **WORKING**
 * Consider a user and aa server trying to establishing a handshake.
