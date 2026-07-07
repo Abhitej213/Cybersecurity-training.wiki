@@ -2,12 +2,12 @@
 Cryptography is a practice of securing a data by converting them into an encrypted form so that the adversaries cannot access them.
 
 # TYPES OF ENCRYPTION
-1. **Symmetric key encryption** :- It uses only single key(unique key) to both encrypt and decrypt data during communication between sender and receiver.
+1. **_Symmetric key encryption_** :- It uses only single key(unique key) to both encrypt and decrypt data during communication between sender and receiver.
 It is a faster process but less secured.
 
 Common algorithms used are AES(Advanced encryption standard) and DES(Data encryption standard).
 
-2. **Asymmetric key encryption** :- In this encryption, two keys are used separately for encryption and decryption between sender and receiver. It is secured compared to symmetric encryption.
+2. **_Asymmetric key encryption_** :- In this encryption, two keys are used separately for encryption and decryption between sender and receiver. It is secured compared to symmetric encryption.
 * Public key --> To encrypt the text.
 * Private key --> To decrypt the text.
 
@@ -21,13 +21,13 @@ We are going to perform symmetric encryption using AES algorithm. Follow the bel
 * To view the decrypted text, view the [decrypted_filename].txt file using cat command.
 
 # IMP TERMS
-* openssl --> A tool
-* enc --> Encryption command
-* -pbkdf2 --> used to set/create encryption password interface
-* -salt --> To add complexity to the command (like adding salt to food)
-* -in --> Insert function
-* -out --> Output function to store encrypted text
-* -d --> Decryption
+* _openssl_ --> A tool
+* _enc_ --> Encryption command
+* _-pbkdf2_ --> used to set/create encryption password interface
+* _-salt_ --> To add complexity to the command (like adding salt to food)
+* _-in_ --> Insert function
+* _-out_ --> Output function to store encrypted text
+* _-d_ --> Decryption
 
 # WORKING OF ASYMMETRIC ENCRYPTION
 Here, we are going to create both public and private key. But first we are going to create private key and then public key using RSA Algorithm. This is because generation of public key is not possible without private key, like need of lock before generating a key. Generate a new file and below are the steps to perform asymmetric encryption;
@@ -37,9 +37,9 @@ Here, we are going to create both public and private key. But first we are going
 * To decrypt [filename].msg file using private key, execute command "Openssl pkeyutl -decrypt -inkey [filename].pem -in [filename].msg -out [new_filename].txt". Now [filename].msg is decrypted and stored the decrypted message as [new_filename].txt.
 
 # IMP TERMS 
-* .pem --> Standard format for saving/generating keys
-* -pubin --> To specify the public key
-* -pubout --> Used to download/generate public key
-* -inkey --> Inserting the key
-* -in --> Inserting a file
-* -out --> Output file
+* _.pem_ --> Standard format for saving/generating keys
+* _-pubin_ --> To specify the public key
+* _-pubout_ --> Used to download/generate public key
+* _-inkey_ --> Inserting the key
+* _-in_--> Inserting a file
+* _-out_--> Output file
