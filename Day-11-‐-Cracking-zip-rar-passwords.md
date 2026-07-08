@@ -1,5 +1,5 @@
 # JOHN THE RIPPER
-John the ripper is a tool which is used to crack hash functioned files. Here we are going to crack zip/rar folders using john tool. But the problem is , the tool only cracks hash folders. 
+John the ripper is a tool which is used to crack hash functioned files. Here we are going to crack zip/rar folders using john tool. But the problem is , the tool only cracks hash folders.
 
 # STEP BY STEP PROCEDURE OF CRACKING PASSWORDS
 * First, we need to have a protected zip/rar file on kali linux terminal.
